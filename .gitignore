@@ -1,0 +1,16 @@
+# Compiled classes (build.sh and manual javac runs)
+build/
+out/
+*.class
+
+# IntelliJ settings
+.idea/
+*.iml
+
+# Files the programs create when you run them
+*_23010270.out
+*.hc
+extracted.*
+
+# Generated input files from the Huffman test script
+tests/huffman/
